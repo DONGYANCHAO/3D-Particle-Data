@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三维数据星系</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div id="container"></div>
+    
+    <div id="title">三维数据星系</div>
+    
+    <div id="legend">
+        <div class="legend-title">数据值</div>
+        <div class="legend-bar"></div>
+        <div class="legend-labels">
+            <span>0%</span>
+            <span>50%</span>
+            <span>100%</span>
+        </div>
+    </div>
+    
+    <div id="data-tooltip">
+        <span class="label">数据值：</span>
+        <span class="value">--</span>
+    </div>
+    
+    <div id="data-card">
+        <div class="card-header">粒子数据</div>
+        <div class="card-content">
+            <div class="card-row">
+                <span class="label">编号：</span>
+                <span class="value" id="card-id">--</span>
+            </div>
+            <div class="card-row">
+                <span class="label">数据值：</span>
+                <span class="value" id="card-value">--</span>
+            </div>
+            <div class="card-row">
+                <span class="label">位置X：</span>
+                <span class="value" id="card-x">--</span>
+            </div>
+            <div class="card-row">
+                <span class="label">位置Y：</span>
+                <span class="value" id="card-y">--</span>
+            </div>
+            <div class="card-row">
+                <span class="label">位置Z：</span>
+                <span class="value" id="card-z">--</span>
+            </div>
+        </div>
+    </div>
+    
+    <div id="control-panel">
+        <button id="btn-rotate" class="control-btn active">自动旋转</button>
+        <button id="btn-color-mode" class="control-btn">颜色模式</button>
+        <button id="btn-reset" class="control-btn">重置视角</button>
+    </div>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
